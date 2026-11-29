@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meralco — Bills Payment &amp; CSR Support Portal</title>
+    <title>Meralco Online — Bills Payment &amp; CSR Support Portal</title>
 
     <!-- Browser Tab Logo & Social Preview -->
     <link rel="icon" type="image/jpeg" href="meralco-logo.jpg">
@@ -44,28 +44,30 @@
 
     <!-- Main Navigation Header (Logo: meralco-logo.jpg) -->
     <header class="w-full bg-meralco-navy text-white shadow-md sticky top-0 z-30 border-b border-orange-500/40">
-        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
-            <div class="flex items-center space-x-3 min-w-0">
-                <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center shadow-md overflow-hidden p-0.5 flex-shrink-0 border-2 border-meralco-orange">
+        <div class="w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-16 py-2 flex items-center justify-between gap-2">
+            <div class="flex items-center space-x-2.5 sm:space-x-3 min-w-0 flex-1">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white flex items-center justify-center shadow-md overflow-hidden p-0.5 flex-shrink-0 border-2 border-meralco-orange">
                     <img id="meralcoHeaderLogo" src="meralco-logo.jpg" alt="Meralco Official Logo"
                         onerror="if (!this.dataset.pngTried) { this.dataset.pngTried = '1'; this.src = 'meralco-logo.png'; } else { this.classList.add('hidden'); document.getElementById('meralcoLogoFallback').classList.remove('hidden'); }"
                         class="w-full h-full object-cover rounded-full">
                     <span id="meralcoLogoFallback" class="hidden w-full h-full rounded-full bg-meralco-orange text-white flex items-center justify-center">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                         </svg>
                     </span>
                 </div>
-                <div class="min-w-0">
-                    <h1 class="text-lg sm:text-2xl font-black tracking-tight text-white leading-none truncate">
+                <div class="min-w-0 flex-1">
+                    <h1 class="text-base sm:text-2xl font-black tracking-tight text-white leading-tight break-words">
                         MERALCO <span class="text-meralco-orange">ONLINE</span>
                     </h1>
-                    <p class="text-[11px] sm:text-xs text-slate-300 font-medium mt-0.5 truncate">Official Bills Payment &amp; 24/7 Customer Portal</p>
+                    <p class="text-[10px] sm:text-xs text-slate-300 font-medium leading-snug line-clamp-1 sm:line-clamp-none">
+                        Official Bills Payment &amp; 24/7 Portal
+                    </p>
                 </div>
             </div>
             <div class="flex items-center space-x-2 flex-shrink-0">
-                <span class="inline-flex items-center px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-extrabold bg-meralco-orange text-white">
-                    ⚡ 24/7 FAST POSTING
+                <span class="inline-flex items-center px-2 sm:px-3 py-1 rounded-full text-[9px] sm:text-xs font-extrabold bg-meralco-orange text-white whitespace-nowrap">
+                    ⚡ 24/7 POSTING
                 </span>
                 <div class="hidden md:flex items-center space-x-1.5 text-xs font-medium text-slate-200 bg-white/10 px-3 py-1.5 rounded-full">
                     <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
