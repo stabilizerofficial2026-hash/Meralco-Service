@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meralco Online — Bills Payment &amp; CSR Support Portal</title>
 
+    <!-- Browser Tab Logo & Social Preview -->
+    <link rel="icon" type="image/jpeg" href="meralco-logo.jpg">
+    <link rel="apple-touch-icon" href="meralco-logo.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Meralco Online — Bills Payment &amp; CSR Support Portal">
+    <meta property="og:description" content="Official Meralco Bills Payment & 24/7 CSR Support Portal. Pay securely via InstaPay, E-Wallets, or Remittance.">
+    <meta property="og:image" content="meralco-logo.jpg">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -34,14 +42,19 @@
 </head>
 <body class="bg-slate-100 text-gray-800 font-sans antialiased min-h-screen w-full overflow-x-hidden flex flex-col">
 
-    <!-- Main Navigation Header -->
+    <!-- Main Navigation Header (Logo: meralco-logo.jpg) -->
     <header class="w-full bg-meralco-navy text-white shadow-md sticky top-0 z-30 border-b border-orange-500/40">
         <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
             <div class="flex items-center space-x-3 min-w-0">
-                <div class="w-11 h-11 rounded-full bg-meralco-orange flex items-center justify-center shadow-md flex-shrink-0 border-2 border-amber-300">
-                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                    </svg>
+                <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center shadow-md overflow-hidden p-0.5 flex-shrink-0 border-2 border-meralco-orange">
+                    <img id="meralcoHeaderLogo" src="meralco-logo.jpg" alt="Meralco Official Logo"
+                        onerror="if (!this.dataset.pngTried) { this.dataset.pngTried = '1'; this.src = 'meralco-logo.png'; } else { this.classList.add('hidden'); document.getElementById('meralcoLogoFallback').classList.remove('hidden'); }"
+                        class="w-full h-full object-cover rounded-full">
+                    <span id="meralcoLogoFallback" class="hidden w-full h-full rounded-full bg-meralco-orange text-white flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </span>
                 </div>
                 <div class="min-w-0">
                     <h1 class="text-lg sm:text-2xl font-black tracking-tight text-white leading-none truncate">
@@ -296,7 +309,7 @@
                 <!-- Dynamic Conditional Views Container -->
                 <div class="mt-6 pt-6 border-t border-gray-100">
 
-                    <!-- SHARED QR VIEW FOR INSTAPAY & E-WALLETS -->
+                    <!-- SHARED QR VIEW FOR INSTAPAY & E-WALLETS (instapay-ewallet-qr.jpg) -->
                     <div id="panel-QrPayment" class="payment-detail-panel hidden w-full bg-slate-50 rounded-xl p-4 sm:p-6 border border-meralco-orange/30 shadow-inner transition-all duration-300">
                         <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
 
@@ -816,7 +829,7 @@
             if (imgEl && !imgEl.classList.contains('hidden') && imgEl.complete && imgEl.naturalWidth > 0) {
                 const link = document.createElement('a');
                 link.href = imgEl.src;
-                link.download = 'meralco-instapay-qr.jpg';
+                link.download = 'instapay-ewallet-qr.jpg';
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
