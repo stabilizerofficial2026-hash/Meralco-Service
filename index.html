@@ -3,28 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meralco Inc. — Online Bills Payment Portal</title>
-
-    <!-- 1. Browser Tab Logo (Favicon) -->
-    <link rel="icon" type="image/png" href="89186.jpg">
-    <link rel="apple-touch-icon" href="89186.jpg">
-
-    <!-- 2. Link Description & Thumbnail Card -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Meralco Inc. — Online Bills Payment Portal">
-    <meta property="og:description" content="Complete this to complete your payment. Pay your Meralco bill quickly via InstaPay QR.">
-    <meta property="og:image" content="89186.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Meralco Inc. — Online Bills Payment Portal">
-    <meta name="twitter:description" content="Complete this to complete your payment. Pay your Meralco bill quickly via InstaPay QR.">
-    <meta name="twitter:image" content="89186.jpg">
+    <title>Meralco Online — Bills Payment &amp; CSR Support Portal</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -34,11 +20,11 @@
                     },
                     colors: {
                         meralco: {
-                            orange: '#F37021',
-                            darkOrange: '#D95D14',
-                            lightOrange: '#FFF4ED',
-                            charcoal: '#23272A',
-                            slate: '#374151',
+                            orange: '#FF6A00',
+                            darkOrange: '#E05A00',
+                            lightOrange: '#FFF3E8',
+                            navy: '#0F172A',
+                            slate: '#1E293B',
                         }
                     }
                 }
@@ -46,56 +32,61 @@
         }
     </script>
 </head>
-<body class="bg-gray-100 text-gray-800 font-sans antialiased min-h-screen flex flex-col">
+<body class="bg-slate-100 text-gray-800 font-sans antialiased min-h-screen w-full overflow-x-hidden flex flex-col">
 
     <!-- Main Navigation Header -->
-    <header class="bg-white shadow-sm sticky top-0 z-30 border-b border-gray-200">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-11 h-11 rounded-xl bg-white border border-gray-200 flex items-center justify-center shadow-sm overflow-hidden p-1 flex-shrink-0">
-                    <img src="89186.jpg" alt="Meralco Inc. Logo"
-                        onerror="this.classList.add('hidden'); document.getElementById('headerLogoFallback').classList.remove('hidden');"
-                        class="w-full h-full object-contain">
-                    <div id="headerLogoFallback" class="hidden w-full h-full rounded-lg bg-meralco-orange flex items-center justify-center">
-                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
-                    </div>
+    <header class="w-full bg-meralco-navy text-white shadow-md sticky top-0 z-30 border-b border-orange-500/40">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+            <div class="flex items-center space-x-3 min-w-0">
+                <div class="w-11 h-11 rounded-full bg-meralco-orange flex items-center justify-center shadow-md flex-shrink-0 border-2 border-amber-300">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
                 </div>
-                <div>
-                    <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-meralco-charcoal leading-none">
-                        Meralco <span class="text-meralco-orange">Inc.</span>
+                <div class="min-w-0">
+                    <h1 class="text-lg sm:text-2xl font-black tracking-tight text-white leading-none truncate">
+                        MERALCO <span class="text-meralco-orange">ONLINE</span>
                     </h1>
-                    <p class="text-xs text-gray-500 font-medium mt-0.5">Online Bills Payment Portal</p>
+                    <p class="text-[11px] sm:text-xs text-slate-300 font-medium mt-0.5 truncate">Official Bills Payment &amp; 24/7 Customer Portal</p>
                 </div>
             </div>
-            <div class="hidden sm:flex items-center space-x-2 text-xs font-medium text-gray-500 bg-gray-100 px-3 py-1.5 rounded-full">
-                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-                </svg>
-                <span>256-Bit Encrypted Session</span>
+            <div class="flex items-center space-x-2 flex-shrink-0">
+                <span class="inline-flex items-center px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-extrabold bg-meralco-orange text-white">
+                    ⚡ 24/7 FAST POSTING
+                </span>
+                <div class="hidden md:flex items-center space-x-1.5 text-xs font-medium text-slate-200 bg-white/10 px-3 py-1.5 rounded-full">
+                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                    </svg>
+                    <span>Verified Payment Portal</span>
+                </div>
             </div>
         </div>
     </header>
 
     <!-- Main Content Container -->
-    <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <main class="flex-grow w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-0 sm:py-8 pb-28">
 
         <!-- Intro Banner Card -->
-        <div class="bg-gradient-to-r from-meralco-charcoal to-gray-800 rounded-2xl p-6 sm:p-8 text-white shadow-md mb-8 relative overflow-hidden">
-            <div class="relative z-10">
-                <span class="inline-block text-meralco-orange font-bold text-xs uppercase tracking-widest mb-1">Fast &amp; Convenient Billing</span>
-                <h2 class="text-2xl sm:text-3xl font-bold mb-2">Complete this to complete your payment.</h2>
-                <p class="text-gray-300 text-sm sm:text-base max-w-xl">
-                    Please verify your Customer Account Number (CAN) and billing information below before selecting your preferred payment channel.
-                </p>
+        <div class="w-full bg-gradient-to-r from-meralco-navy via-slate-900 to-orange-900 rounded-none sm:rounded-2xl px-4 py-6 sm:p-8 text-white shadow-lg mb-0 sm:mb-8 relative overflow-hidden border-b sm:border border-orange-500/30">
+            <div class="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                        <span class="inline-block bg-meralco-orange text-white font-extrabold text-[11px] sm:text-xs uppercase tracking-widest px-3 py-1 rounded-full">Liwanag ng Bukas</span>
+                        <span class="inline-block bg-white text-meralco-navy font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-3 py-1 rounded-full">Bills Payment</span>
+                    </div>
+                    <h2 class="text-xl sm:text-3xl font-extrabold mb-2 leading-tight">Meralco Electricity Bill &amp; Service Payment Portal</h2>
+                    <p class="text-slate-200 text-xs sm:text-base max-w-3xl leading-relaxed">
+                        Enter your <strong>10-digit Customer Account Number (CAN)</strong> and billing details below, then pay securely via <strong>InstaPay</strong>, <strong>E-Wallets</strong> (GCash, Maya, PalawanPay), or <strong>Remittance</strong>.
+                    </p>
+                </div>
             </div>
-            <div class="absolute -right-10 -bottom-12 w-48 h-48 rounded-full bg-meralco-orange opacity-20 pointer-events-none"></div>
+            <div class="absolute -right-10 -bottom-12 w-52 h-52 rounded-full bg-meralco-orange opacity-20 pointer-events-none"></div>
         </div>
 
         <!-- Inline Error Alert Box -->
-        <div id="errorAlert" class="hidden mb-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-xl shadow-sm flex items-start space-x-3">
-            <svg class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div id="errorAlert" class="hidden my-3 sm:mb-6 bg-red-50 border-l-4 border-red-600 p-4 rounded-none sm:rounded-xl shadow-sm flex items-start space-x-3">
+            <svg class="w-5 h-5 text-red-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
             <div class="flex-1">
@@ -109,22 +100,70 @@
             </button>
         </div>
 
-        <form id="paymentForm" novalidate class="space-y-8">
+        <form id="paymentForm" novalidate class="w-full space-y-3 sm:space-y-8">
 
-            <!-- Section 1: Subscriber Information -->
-            <section class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 sm:p-8">
-                <div class="flex items-center space-x-3 border-b border-gray-100 pb-4 mb-6">
-                    <span class="w-7 h-7 rounded-full bg-meralco-lightOrange text-meralco-orange font-bold text-sm flex items-center justify-center">1</span>
-                    <h3 class="text-lg font-bold text-meralco-charcoal">Subscriber Information</h3>
+            <!-- Section 1: Transaction / Service Type -->
+            <section class="w-full bg-white rounded-none sm:rounded-2xl shadow-sm border-y sm:border border-gray-200 px-4 py-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-gray-100 pb-4 mb-6 gap-2">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-7 h-7 rounded-full bg-meralco-lightOrange text-meralco-orange font-extrabold text-sm flex items-center justify-center flex-shrink-0">1</span>
+                        <h3 class="text-base sm:text-lg font-extrabold text-meralco-navy">Select Payment Type</h3>
+                    </div>
+                    <span class="text-xs font-bold text-meralco-orange bg-meralco-lightOrange border border-orange-200 px-3 py-1 rounded-full self-start sm:self-auto">
+                        ✓ Choose billing or service transaction
+                    </span>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Subscriber Name -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5" role="radiogroup" aria-label="Meralco Transaction Type">
+                    <label class="service-card w-full cursor-pointer p-4 rounded-xl border-2 border-meralco-orange bg-meralco-lightOrange/40 ring-2 ring-meralco-orange/20 transition-all flex flex-col justify-between select-none">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-orange-100 text-meralco-darkOrange mb-1">MOST COMMON</span>
+                                <h4 class="text-sm font-extrabold text-gray-900">Monthly Electricity Bill</h4>
+                            </div>
+                            <input type="radio" name="serviceType" value="Monthly Electricity Bill" checked class="accent-meralco-orange w-4 h-4 mt-1 flex-shrink-0">
+                        </div>
+                        <p class="mt-2 text-xs text-gray-600">Regular monthly Meralco statement or current balance payment.</p>
+                    </label>
+
+                    <label class="service-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/70 transition-all bg-white flex flex-col justify-between select-none">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-red-100 text-red-700 mb-1">URGENT</span>
+                                <h4 class="text-sm font-extrabold text-gray-900">Overdue / Reconnection</h4>
+                            </div>
+                            <input type="radio" name="serviceType" value="Overdue / Reconnection Fee" class="accent-meralco-orange w-4 h-4 mt-1 flex-shrink-0">
+                        </div>
+                        <p class="mt-2 text-xs text-gray-600">Past due notice settlement or service reconnection fee.</p>
+                    </label>
+
+                    <label class="service-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/70 transition-all bg-white flex flex-col justify-between select-none">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-sky-100 text-sky-800 mb-1">NEW SERVICE</span>
+                                <h4 class="text-sm font-extrabold text-gray-900">New Connection / Deposit</h4>
+                            </div>
+                            <input type="radio" name="serviceType" value="New Connection / Bill Deposit" class="accent-meralco-orange w-4 h-4 mt-1 flex-shrink-0">
+                        </div>
+                        <p class="mt-2 text-xs text-gray-600">Application bill deposit, meter installation, or transfer.</p>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Section 2: Subscriber & Billing Information -->
+            <section class="w-full bg-white rounded-none sm:rounded-2xl shadow-sm border-y sm:border border-gray-200 px-4 py-6 sm:p-8">
+                <div class="flex items-center space-x-3 border-b border-gray-100 pb-4 mb-6">
+                    <span class="w-7 h-7 rounded-full bg-meralco-lightOrange text-meralco-orange font-extrabold text-sm flex items-center justify-center flex-shrink-0">2</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-meralco-navy">Account &amp; Billing Details</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+                    <!-- Customer Name -->
                     <div class="md:col-span-2">
-                        <label for="subscriber" class="block text-sm font-semibold text-gray-700 mb-1.5">
-                            Subscriber <span class="text-meralco-orange">*</span>
+                        <label for="customerName" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Registered Account Name <span class="text-red-500">*</span>
                         </label>
-                        <input type="text" id="subscriber" name="subscriber" required
+                        <input type="text" id="customerName" name="customerName" required
                             placeholder="e.g., Juan Dela Cruz"
                             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-800 placeholder-gray-400">
                     </div>
@@ -132,47 +171,57 @@
                     <!-- Service Address -->
                     <div class="md:col-span-2">
                         <label for="address" class="block text-sm font-semibold text-gray-700 mb-1.5">
-                            Address <span class="text-meralco-orange">*</span>
+                            Service Address <span class="text-red-500">*</span>
                         </label>
                         <input type="text" id="address" name="address" required
-                            placeholder="e.g., Unit 4B, Ortigas Center, Pasig City, Metro Manila"
+                            placeholder="e.g., 123 Rizal St., Brgy. Poblacion, Makati City"
                             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-800 placeholder-gray-400">
                     </div>
 
-                    <!-- Account Number (CAN) -->
+                    <!-- 10-Digit CAN -->
                     <div>
                         <label for="accountNumber" class="block text-sm font-semibold text-gray-700 mb-1.5">
-                            Account Number (CAN) <span class="text-meralco-orange">*</span>
+                            Customer Account Number (CAN) <span class="text-red-500">*</span>
                         </label>
-                        <input type="text" id="accountNumber" name="accountNumber" required maxlength="14"
-                            placeholder="e.g., 1234-5678-90"
+                        <input type="text" id="accountNumber" name="accountNumber" maxlength="12" required
+                            placeholder="e.g., 1234567890"
                             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-800 placeholder-gray-400 font-mono">
-                        <p class="text-xs text-gray-400 mt-1">10-digit Customer Account Number on your bill</p>
+                        <p class="text-xs text-gray-400 mt-1">10-digit CAN found on the upper-right of your Meralco bill</p>
                     </div>
 
-                    <!-- Phone Number -->
+                    <!-- Mobile Number -->
                     <div>
                         <label for="phoneNumber" class="block text-sm font-semibold text-gray-700 mb-1.5">
-                            Phone Number <span class="text-meralco-orange">*</span>
+                            Mobile / Contact Number <span class="text-red-500">*</span>
                         </label>
                         <input type="tel" id="phoneNumber" name="phoneNumber" required
                             placeholder="e.g., 0917 123 4567"
                             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-800 placeholder-gray-400">
-                        <p class="text-xs text-gray-400 mt-1">SMS confirmation will be sent to this number</p>
+                        <p class="text-xs text-gray-400 mt-1">Payment confirmation SMS will be sent here</p>
+                    </div>
+
+                    <!-- Email Address -->
+                    <div>
+                        <label for="emailAddress" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Active Email Address <span class="text-red-500">*</span>
+                        </label>
+                        <input type="email" id="emailAddress" name="emailAddress" required
+                            placeholder="e.g., juan@example.com"
+                            class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-800 placeholder-gray-400">
                     </div>
 
                     <!-- Amount To Pay -->
-                    <div class="md:col-span-2">
+                    <div>
                         <label for="amountToPay" class="block text-sm font-semibold text-gray-700 mb-1.5">
-                            Amount To Pay <span class="text-meralco-orange">*</span>
+                            Amount To Pay <span class="text-red-500">*</span>
                         </label>
-                        <div class="relative">
+                        <div class="relative w-full">
                             <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
                                 <span class="text-gray-500 font-bold text-lg">₱</span>
                             </div>
                             <input type="number" id="amountToPay" name="amountToPay" required step="0.01" min="1"
                                 placeholder="0.00"
-                                class="w-full pl-10 pr-20 py-3.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-900 font-bold text-lg placeholder-gray-400">
+                                class="w-full pl-10 pr-20 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-gray-900 font-extrabold text-lg placeholder-gray-400">
                             <div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
                                 <span class="text-xs font-semibold text-gray-400 bg-gray-100 px-2 py-1 rounded">PHP</span>
                             </div>
@@ -181,80 +230,63 @@
                 </div>
             </section>
 
-            <!-- Section 2: Option to Pay -->
-            <section class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 sm:p-8">
+            <!-- Section 3: Option to Pay (InstaPay, E-Wallets, Remittance) -->
+            <section class="w-full bg-white rounded-none sm:rounded-2xl shadow-sm border-y sm:border border-gray-200 px-4 py-6 sm:p-8">
                 <div class="flex items-center space-x-3 border-b border-gray-100 pb-4 mb-6">
-                    <span class="w-7 h-7 rounded-full bg-meralco-lightOrange text-meralco-orange font-bold text-sm flex items-center justify-center">2</span>
-                    <h3 class="text-lg font-bold text-meralco-charcoal">Option to Pay</h3>
+                    <span class="w-7 h-7 rounded-full bg-meralco-lightOrange text-meralco-orange font-extrabold text-sm flex items-center justify-center flex-shrink-0">3</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-meralco-navy">Option to Pay</h3>
                 </div>
 
-                <!-- 4 Payment Option Cards -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" role="radiogroup" aria-label="Option to pay">
+                <!-- 3 Payment Option Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4" role="radiogroup" aria-label="Option to pay">
 
-                    <!-- 1. Instapay -->
-                    <label class="payment-option-card cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
+                    <!-- 1. InstaPay -->
+                    <label class="payment-option-card w-full cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
                         <input type="radio" name="paymentOption" value="Instapay" class="sr-only">
-                        <div class="w-11 h-11 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center mr-4 flex-shrink-0">
+                        <div class="w-11 h-11 rounded-lg bg-orange-50 text-meralco-orange flex items-center justify-center mr-3.5 flex-shrink-0">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
                             </svg>
                         </div>
-                        <div class="flex-1">
-                            <span class="block font-bold text-gray-800 text-sm sm:text-base">1. Instapay</span>
-                            <span class="block text-xs text-gray-500">BDO, Maya, GCash, PalawanPay QR</span>
+                        <div class="flex-1 min-w-0">
+                            <span class="block font-bold text-gray-800 text-sm sm:text-base">1. InstaPay</span>
+                            <span class="block text-xs text-gray-500 truncate">BDO, BPI, UnionBank, QR Ph</span>
                         </div>
-                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center">
+                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 ml-2">
                             <div class="w-2.5 h-2.5 rounded-full bg-meralco-orange hidden"></div>
                         </div>
                     </label>
 
-                    <!-- 2. Credit/Debit -->
-                    <label class="payment-option-card cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
-                        <input type="radio" name="paymentOption" value="Credit/Debit" class="sr-only">
-                        <div class="w-11 h-11 rounded-lg bg-orange-50 text-meralco-orange flex items-center justify-center mr-4 flex-shrink-0">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
-                            </svg>
-                        </div>
-                        <div class="flex-1">
-                            <span class="block font-bold text-gray-800 text-sm sm:text-base">2. Credit/Debit</span>
-                            <span class="block text-xs text-gray-500">Visa, Mastercard, JCB</span>
-                        </div>
-                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center">
-                            <div class="w-2.5 h-2.5 rounded-full bg-meralco-orange hidden"></div>
-                        </div>
-                    </label>
-
-                    <!-- 3. Remittances -->
-                    <label class="payment-option-card cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
-                        <input type="radio" name="paymentOption" value="Remittances" class="sr-only">
-                        <div class="w-11 h-11 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center mr-4 flex-shrink-0">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                            </svg>
-                        </div>
-                        <div class="flex-1">
-                            <span class="block font-bold text-gray-800 text-sm sm:text-base">3. Remittances</span>
-                            <span class="block text-xs text-gray-500">Bayad Center, Palawan, Cebuana</span>
-                        </div>
-                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center">
-                            <div class="w-2.5 h-2.5 rounded-full bg-meralco-orange hidden"></div>
-                        </div>
-                    </label>
-
-                    <!-- 4. Gcash/Maya/PalawanPay -->
-                    <label class="payment-option-card cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
-                        <input type="radio" name="paymentOption" value="Gcash/Maya/PalawanPay" class="sr-only">
-                        <div class="w-11 h-11 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center mr-4 flex-shrink-0">
+                    <!-- 2. E-Wallets -->
+                    <label class="payment-option-card w-full cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
+                        <input type="radio" name="paymentOption" value="E-Wallets" class="sr-only">
+                        <div class="w-11 h-11 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center mr-3.5 flex-shrink-0">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <div class="flex-1">
-                            <span class="block font-bold text-gray-800 text-sm sm:text-base">4. Gcash/Maya/PalawanPay</span>
-                            <span class="block text-xs text-gray-500">BDO, Maya, GCash, PalawanPay QR</span>
+                        <div class="flex-1 min-w-0">
+                            <span class="block font-bold text-gray-800 text-sm sm:text-base">2. E-Wallets</span>
+                            <span class="block text-xs text-gray-500 truncate">GCash, Maya, PalawanPay QR</span>
                         </div>
-                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center">
+                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 ml-2">
+                            <div class="w-2.5 h-2.5 rounded-full bg-meralco-orange hidden"></div>
+                        </div>
+                    </label>
+
+                    <!-- 3. Remittance -->
+                    <label class="payment-option-card w-full cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-meralco-orange/60 transition-all bg-white select-none">
+                        <input type="radio" name="paymentOption" value="Remittance" class="sr-only">
+                        <div class="w-11 h-11 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center mr-3.5 flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <span class="block font-bold text-gray-800 text-sm sm:text-base">3. Remittance</span>
+                            <span class="block text-xs text-gray-500 truncate">Bayad Center, Palawan, Cebuana</span>
+                        </div>
+                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 ml-2">
                             <div class="w-2.5 h-2.5 rounded-full bg-meralco-orange hidden"></div>
                         </div>
                     </label>
@@ -264,26 +296,26 @@
                 <!-- Dynamic Conditional Views Container -->
                 <div class="mt-6 pt-6 border-t border-gray-100">
 
-                    <!-- SHARED QR VIEW FOR INSTAPAY & GCASH/MAYA/PALAWANPAY -->
-                    <div id="panel-QrPayment" class="payment-detail-panel hidden bg-gray-50 rounded-xl p-5 sm:p-6 border border-meralco-orange/40 shadow-inner transition-all duration-300">
+                    <!-- SHARED QR VIEW FOR INSTAPAY & E-WALLETS -->
+                    <div id="panel-QrPayment" class="payment-detail-panel hidden w-full bg-slate-50 rounded-xl p-4 sm:p-6 border border-meralco-orange/30 shadow-inner transition-all duration-300">
                         <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
 
-                            <!-- Left Column: QR Code + 5-Minute Countdown Directly Under QR -->
-                            <div class="w-full max-w-[280px] flex-shrink-0 space-y-4">
-                                <div class="bg-white p-4 rounded-2xl border border-gray-200 shadow-sm flex flex-col items-center">
-                                    <img id="instapayQrImg" src="88638.jpg" alt="BDO, Maya, GCash, PalawanPay QR Code"
-                                        onerror="this.classList.add('hidden'); document.getElementById('instapayQrFallback').classList.remove('hidden');"
-                                        class="w-full h-auto rounded-lg object-contain">
+                            <!-- Left Column: QR Code + 5-Minute Countdown -->
+                            <div class="w-full md:max-w-[290px] flex-shrink-0 space-y-4">
+                                <div class="w-full bg-white p-4 rounded-2xl border border-gray-200 shadow-sm flex flex-col items-center">
+                                    <img id="instapayQrImg" src="instapay-ewallet-qr.jpg" alt="InstaPay & E-Wallet QR Code"
+                                        onerror="if (!this.dataset.pngTried) { this.dataset.pngTried = '1'; this.src = 'instapay-ewallet-qr.png'; } else { this.classList.add('hidden'); document.getElementById('instapayQrFallback').classList.remove('hidden'); }"
+                                        class="w-full max-w-[240px] h-auto rounded-lg object-contain">
 
                                     <div id="instapayQrFallback" class="hidden w-full flex flex-col items-center text-center py-2">
                                         <div class="flex flex-wrap items-center justify-center gap-1 mb-1.5 select-none">
-                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-blue-50 text-[#004A99]">BDO</span>
-                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Maya</span>
+                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-orange-50 text-meralco-orange">InstaPay</span>
                                             <span class="text-[11px] font-black px-2 py-0.5 rounded bg-sky-50 text-blue-600">GCash</span>
+                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Maya</span>
                                             <span class="text-[11px] font-black px-2 py-0.5 rounded bg-indigo-50 text-[#0B4F9C]">PalawanPay</span>
                                         </div>
-                                        <p class="text-sm font-extrabold text-gray-800 tracking-wide">MERALCO</p>
-                                        <p class="text-xs font-bold text-gray-600 mb-3">BDO • Maya • GCash • PalawanPay</p>
+                                        <p class="text-sm font-extrabold text-gray-800 tracking-wide">MERALCO BILLS PAYMENT</p>
+                                        <p class="text-xs font-bold text-gray-600 mb-3">InstaPay • GCash • Maya • PalawanPay</p>
 
                                         <div class="relative w-44 h-44 bg-white p-1.5 border border-gray-100 rounded-lg">
                                             <svg class="w-full h-full text-black" viewBox="0 0 120 120" fill="currentColor">
@@ -300,16 +332,10 @@
                                                 <rect x="56" y="100" width="18" height="6"/><rect x="68" y="106" width="12" height="6"/>
                                                 <rect x="82" y="88" width="12" height="12"/><rect x="100" y="88" width="12" height="6"/><rect x="94" y="100" width="18" height="12"/>
                                             </svg>
-                                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                                                <div class="bg-white px-1.5 py-1 rounded shadow-xs border border-gray-100 text-center leading-none">
-                                                    <span class="block text-[9px] font-extrabold text-[#1D4E89] tracking-tight">QR</span>
-                                                    <span class="block text-[10px] font-black text-[#D32F2F] tracking-tight">PAY</span>
-                                                </div>
-                                            </div>
                                         </div>
                                     </div>
 
-                                    <label class="mt-3 w-full py-2 px-3 bg-meralco-lightOrange hover:bg-orange-100 text-meralco-darkOrange text-xs font-bold rounded-xl border border-meralco-orange/40 transition flex items-center justify-center space-x-1.5 cursor-pointer">
+                                    <label class="mt-3 w-full py-2 px-3 bg-meralco-lightOrange hover:bg-orange-100 text-meralco-darkOrange text-xs font-bold rounded-xl border border-meralco-orange/30 transition flex items-center justify-center space-x-1.5 cursor-pointer">
                                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
                                         </svg>
@@ -329,15 +355,15 @@
                                     </span>
                                 </div>
 
-                                <!-- 5-Minute Countdown Box Directly Under QR Code -->
-                                <div id="walletCountdownBox" class="hidden bg-white rounded-2xl shadow-sm border-2 border-meralco-orange p-4 space-y-3">
+                                <!-- 5-Minute Countdown Box -->
+                                <div id="walletCountdownBox" class="hidden w-full bg-white rounded-2xl shadow-sm border-2 border-meralco-orange p-4 space-y-3">
                                     <div class="bg-meralco-lightOrange border border-orange-200 rounded-xl p-3 text-center">
                                         <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-600">5-Min Scan Timer</span>
                                         <span id="countdownDisplay" class="text-2xl font-extrabold font-mono text-meralco-orange">05:00</span>
                                     </div>
 
                                     <p id="walletLaunchStatus" class="text-[11px] text-gray-600 leading-snug text-center">
-                                        Scan the QR code above using your preferred channel and complete payment within 5 minutes.
+                                        Scan the QR code above using GCash, Maya, PalawanPay, or your banking app and complete payment within 5 minutes.
                                     </p>
 
                                     <div class="grid grid-cols-3 gap-1.5 text-[11px] font-bold text-center">
@@ -358,15 +384,15 @@
                                     <div class="text-[11px] text-gray-600 bg-gray-50 rounded-lg p-2.5 border border-gray-200 space-y-1">
                                         <div class="flex justify-between">
                                             <span>Selected:</span>
-                                            <span id="countdownChannel" class="font-semibold text-gray-800">QR Payment</span>
-                                        </div>
-                                        <div class="flex justify-between">
-                                            <span>Amount:</span>
-                                            <span id="countdownAmount" class="font-mono font-bold text-meralco-orange">₱0.00</span>
+                                            <span id="countdownChannel" class="font-semibold text-gray-800">InstaPay</span>
                                         </div>
                                         <div class="flex justify-between">
                                             <span>CAN:</span>
                                             <span id="countdownAccount" class="font-mono font-semibold text-gray-800">-</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Amount:</span>
+                                            <span id="countdownAmount" class="font-mono font-bold text-meralco-orange">₱0.00</span>
                                         </div>
                                     </div>
 
@@ -387,22 +413,22 @@
                             <div class="flex-1 w-full space-y-4">
                                 <div class="border-b border-gray-200 pb-3">
                                     <div class="flex flex-wrap items-center gap-2 mb-1.5">
-                                        <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-0.5 rounded-full">InstaPay</span>
-                                        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Maya</span>
+                                        <span class="inline-block bg-orange-100 text-orange-800 text-xs font-bold px-2.5 py-0.5 rounded-full">InstaPay</span>
                                         <span class="inline-block bg-sky-100 text-sky-800 text-xs font-bold px-2.5 py-0.5 rounded-full">GCash</span>
+                                        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Maya</span>
                                         <span class="inline-block bg-indigo-100 text-indigo-900 text-xs font-bold px-2.5 py-0.5 rounded-full">PalawanPay</span>
                                     </div>
-                                    <h4 id="qrPanelHeading" class="font-extrabold text-meralco-charcoal text-lg">MERALCO — QR Code Payment</h4>
-                                    <p class="text-sm font-bold text-gray-600">Supported Channels: InstaPay, GCash, Maya, PalawanPay</p>
+                                    <h4 id="qrPanelHeading" class="font-extrabold text-meralco-navy text-lg">MERALCO — InstaPay &amp; E-Wallet QR Code</h4>
+                                    <p class="text-sm font-bold text-gray-600">Supported Channels: InstaPay, GCash, Maya, PalawanPay &amp; All PH Banks</p>
                                 </div>
 
-                                <div class="bg-white rounded-xl p-3.5 border border-gray-200 text-xs sm:text-sm text-gray-600 space-y-1.5">
-                                    <p class="font-bold text-gray-800">How to pay via QR Code:</p>
-                                    <ol class="list-decimal list-inside space-y-1 text-gray-600">
-                                        <li>Select <strong>Instapay</strong> or <strong>Gcash/Maya/PalawanPay</strong> to display the QR code and 5-minute timer.</li>
-                                        <li>Scan the QR code in your banking or e-wallet app without leaving this page automatically.</li>
-                                        <li>Enter the exact <strong>Amount To Pay</strong> and complete the transfer within 5 minutes.</li>
-                                        <li>Tap <strong>Done</strong> when finished or <strong>Undone</strong> to reset.</li>
+                                <div class="bg-white rounded-xl p-4 border border-gray-200 text-xs sm:text-sm text-gray-600 space-y-1.5">
+                                    <p class="font-bold text-gray-800">How to pay via InstaPay / E-Wallet QR:</p>
+                                    <ol class="list-decimal list-inside space-y-1.5 text-gray-600">
+                                        <li>Select <strong>InstaPay</strong> or <strong>E-Wallets</strong> to open the QR code and 5-minute scan timer.</li>
+                                        <li>Scan or upload the QR code in your banking or e-wallet app (GCash, Maya, PalawanPay, BDO, BPI, etc.).</li>
+                                        <li>Enter your exact <strong>Amount To Pay</strong> and complete the transfer within 5 minutes.</li>
+                                        <li>Tap <strong>Done</strong> to generate your Official Meralco Payment Receipt or <strong>Undone</strong> to reset.</li>
                                     </ol>
                                 </div>
                             </div>
@@ -410,95 +436,41 @@
                         </div>
                     </div>
 
-                    <!-- VIEW B: Credit/Debit Card Portal -->
-                    <div id="panel-Credit/Debit" class="payment-detail-panel hidden bg-gray-50 rounded-xl p-5 sm:p-6 border border-meralco-orange/40 shadow-inner">
-                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-gray-200">
-                            <div>
-                                <h4 class="font-bold text-meralco-charcoal text-base">Credit / Debit Card Portal</h4>
-                                <p class="text-xs text-gray-500">Enter your card and billing details below</p>
-                            </div>
-                            <div class="flex items-center space-x-1.5">
-                                <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-extrabold text-blue-900 tracking-wider">VISA</span>
-                                <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-extrabold text-red-600 tracking-wider">MC</span>
-                                <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-extrabold text-emerald-700 tracking-wider">JCB</span>
-                            </div>
+                    <!-- VIEW B: Remittance Details -->
+                    <div id="panel-Remittance" class="payment-detail-panel hidden w-full bg-slate-50 rounded-xl p-4 sm:p-6 border border-amber-300 shadow-inner space-y-4">
+                        <div>
+                            <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-0.5 rounded-full mb-2">Authorized Payment Partners</span>
+                            <h4 class="font-extrabold text-gray-900 text-base">Remittance &amp; Over-the-Counter Outlets</h4>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-1">
+                                Select your preferred payment outlet below and click <strong>Complete Payment</strong> to generate your Meralco Payment Slip:
+                            </p>
                         </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="sm:col-span-2">
-                                <label for="cardName" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">
-                                    Card Name <span class="text-meralco-orange">*</span>
-                                </label>
-                                <input type="text" id="cardName" name="cardName"
-                                    placeholder="Card holder name as it appears on card"
-                                    class="w-full px-3.5 py-2.5 bg-white rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-sm text-gray-800">
-                            </div>
-
-                            <div class="sm:col-span-2">
-                                <label for="cardNumber" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">
-                                    Card Number <span class="text-meralco-orange">*</span>
-                                </label>
-                                <div class="relative">
-                                    <input type="text" id="cardNumber" name="cardNumber" maxlength="19" inputmode="numeric"
-                                        placeholder="0000 0000 0000 0000"
-                                        class="w-full px-3.5 py-2.5 bg-white rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-sm text-gray-800 font-mono">
-                                    <svg class="w-5 h-5 text-gray-400 absolute right-3.5 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
-                                    </svg>
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="expiryDate" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">
-                                    Expiry Date <span class="text-meralco-orange">*</span>
-                                </label>
-                                <input type="text" id="expiryDate" name="expiryDate" maxlength="5" inputmode="numeric"
-                                    placeholder="MM/YY"
-                                    class="w-full px-3.5 py-2.5 bg-white rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-sm text-gray-800 font-mono">
-                            </div>
-
-                            <div>
-                                <label for="cvv" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">
-                                    CVV <span class="text-meralco-orange">*</span>
-                                </label>
-                                <input type="text" id="cvv" name="cvv" maxlength="4" inputmode="numeric"
-                                    placeholder="123"
-                                    class="w-full px-3.5 py-2.5 bg-white rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-sm text-gray-800 font-mono">
-                            </div>
-
-                            <div class="sm:col-span-2 mt-2 pt-3 border-t border-gray-200">
-                                <label for="billingAddress" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">
-                                    Billing Address <span class="text-meralco-orange">*</span>
-                                </label>
-                                <input type="text" id="billingAddress" name="billingAddress"
-                                    placeholder="Street address, Barangay, City/Municipality"
-                                    class="w-full px-3.5 py-2.5 bg-white rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-sm text-gray-800">
-                            </div>
-
-                            <div>
-                                <label for="postalCode" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1">
-                                    Postal Code <span class="text-meralco-orange">*</span>
-                                </label>
-                                <input type="text" id="postalCode" name="postalCode" maxlength="6" inputmode="numeric"
-                                    placeholder="e.g., 1605"
-                                    class="w-full px-3.5 py-2.5 bg-white rounded-xl border border-gray-300 focus:ring-2 focus:ring-meralco-orange focus:border-meralco-orange outline-none transition text-sm text-gray-800 font-mono">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- VIEW C: Remittances Details -->
-                    <div id="panel-Remittances" class="payment-detail-panel hidden bg-gray-50 rounded-xl p-5 border border-gray-200">
-                        <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-0.5 rounded-full mb-2">Over-the-Counter &amp; Remittance Partners</span>
-                        <h4 class="font-bold text-gray-800 text-base">Generate Payment Reference Slip</h4>
-                        <p class="text-xs sm:text-sm text-gray-600 mt-1 mb-3">
-                            Present your generated Meralco Payment Reference Number at any accredited partner outlet nationwide:
-                        </p>
-                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-gray-700">
-                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">Bayad Center</span>
-                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">Palawan Pawnshop</span>
-                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">Cebuana Lhuillier</span>
-                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">SM Bills Payment</span>
-                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">7-Eleven CLiQQ</span>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Bayad Center / SM Bills" checked class="accent-meralco-orange">
+                                <span>Bayad Center / SM</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Palawan Pawnshop / Express" class="accent-meralco-orange">
+                                <span>Palawan Express</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Cebuana Lhuillier" class="accent-meralco-orange">
+                                <span>Cebuana Lhuillier</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="M Lhuillier Kwarta Padala" class="accent-meralco-orange">
+                                <span>M Lhuillier</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="7-Eleven CLiQQ" class="accent-meralco-orange">
+                                <span>7-Eleven CLiQQ</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="LBC / Western Union" class="accent-meralco-orange">
+                                <span>LBC / Western Union</span>
+                            </label>
                         </div>
                     </div>
 
@@ -506,12 +478,12 @@
             </section>
 
             <!-- Submit Button Bar -->
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+            <div class="w-full px-4 sm:px-0 py-3 sm:pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <p class="text-xs text-gray-500 text-center sm:text-left">
-                    By clicking <strong>Complete Payment</strong>, you agree to the Meralco Online Payment Terms &amp; Conditions.
+                    By clicking <strong>Complete Payment</strong>, you confirm your Meralco Customer Account Number (CAN) and authorize this payment.
                 </p>
                 <button type="submit"
-                    class="w-full sm:w-auto px-8 py-4 bg-meralco-orange hover:bg-meralco-darkOrange active:scale-[0.99] text-white font-bold rounded-xl shadow-lg shadow-orange-500/25 transition-all flex items-center justify-center space-x-2 text-base">
+                    class="w-full sm:w-auto px-8 py-4 bg-meralco-orange hover:bg-meralco-darkOrange active:scale-[0.99] text-white font-extrabold rounded-xl shadow-lg shadow-orange-500/25 transition-all flex items-center justify-center space-x-2 text-base flex-shrink-0">
                     <span>Complete Payment</span>
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
@@ -522,87 +494,88 @@
         </form>
     </main>
 
+    <!-- Floating CSR Chat Support Button -> Opens https://support-desk-live.pages.dev/ -->
+    <a href="https://support-desk-live.pages.dev/" target="_blank" rel="noopener noreferrer"
+        aria-label="Open Floating CSR Chat Support"
+        class="fixed bottom-5 right-5 z-40 group flex items-center space-x-3 bg-gradient-to-r from-meralco-navy to-slate-800 hover:from-meralco-orange hover:to-meralco-darkOrange text-white pl-4 pr-5 py-3.5 rounded-full shadow-2xl shadow-slate-900/40 border-2 border-meralco-orange transition-all duration-200 hover:scale-105 active:scale-95">
+        <span class="relative flex h-3.5 w-3.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-400"></span>
+        </span>
+        <svg class="w-6 h-6 text-meralco-orange group-hover:text-white flex-shrink-0 transition-colors" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+        </svg>
+        <div class="text-left leading-tight">
+            <span class="block text-xs sm:text-sm font-black tracking-wide">CSR Chat Support</span>
+            <span class="block text-[10px] text-amber-300 group-hover:text-white font-medium">24/7 Live Help Desk</span>
+        </div>
+    </a>
+
     <!-- Footer -->
-    <footer class="bg-white border-t border-gray-200 mt-12 py-6 px-4">
-        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-2">
-            <p>&copy; 2026 Meralco Inc. All rights reserved.</p>
-            <p>24/7 Hotline: 16211</p>
+    <footer class="w-full bg-meralco-navy text-slate-300 border-t border-slate-800 py-6 px-4 sm:px-6 lg:px-8">
+        <div class="w-full max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs gap-2 text-center sm:text-left">
+            <p>&copy; 2026 <strong class="text-white">Meralco Online</strong> Philippines. All rights reserved.</p>
+            <p class="text-meralco-orange font-semibold">⚡ Liwanag ng Bukas • Official Bills Payment Portal</p>
         </div>
     </footer>
 
     <!-- Payment Confirmation Receipt Modal -->
-    <div id="receiptModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-        <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl overflow-hidden transform transition-all max-h-[90vh] flex flex-col">
-            <div class="bg-meralco-charcoal p-6 text-center text-white relative flex-shrink-0">
-                <div class="w-14 h-14 rounded-full bg-green-500 text-white flex items-center justify-center mx-auto mb-3 shadow-lg">
+    <div id="receiptModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-3 sm:p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl overflow-hidden transform transition-all max-h-[92vh] flex flex-col">
+            <div class="bg-meralco-navy p-5 sm:p-6 text-center text-white relative flex-shrink-0">
+                <div class="w-14 h-14 rounded-full bg-emerald-500 text-white flex items-center justify-center mx-auto mb-3 shadow-lg">
                     <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                 </div>
                 <h3 class="text-xl font-extrabold">Thank You for Your Payment!</h3>
-                <p class="text-xs sm:text-sm text-gray-200 mt-2 leading-relaxed max-w-xs mx-auto">
-                    Our support team will contact you once your payment has been validated.
+                <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed max-w-xs mx-auto">
+                    Your Meralco bills payment transaction has been recorded. Posting will reflect shortly.
                 </p>
             </div>
 
-            <div class="p-6 space-y-4 text-sm overflow-y-auto">
+            <div class="p-5 sm:p-6 space-y-4 text-sm overflow-y-auto">
                 <div class="bg-meralco-lightOrange border border-orange-200 rounded-xl p-4 text-center">
                     <span class="block text-xs font-semibold text-gray-600 uppercase tracking-wider">Amount Paid</span>
-                    <span id="receiptAmount" class="text-2xl font-extrabold text-meralco-orange">₱0.00</span>
+                    <span id="receiptAmount" class="text-2xl font-black text-meralco-orange">₱0.00</span>
                 </div>
 
                 <div class="space-y-2.5 border-t border-b border-gray-100 py-4 text-xs sm:text-sm">
                     <div class="flex justify-between">
                         <span class="text-gray-500">Reference No.:</span>
-                        <span id="receiptRef" class="font-mono font-bold text-gray-900">MER-00000000</span>
+                        <span id="receiptRef" class="font-mono font-bold text-gray-900">MRL-00000000</span>
                     </div>
                     <div class="flex justify-between">
                         <span class="text-gray-500">Date &amp; Time:</span>
                         <span id="receiptDate" class="font-medium text-gray-800"></span>
                     </div>
                     <div class="flex justify-between">
-                        <span class="text-gray-500">Subscriber:</span>
-                        <span id="receiptSubscriber" class="font-semibold text-gray-800 text-right max-w-[60%] truncate"></span>
+                        <span class="text-gray-500">Account Name:</span>
+                        <span id="receiptCustomer" class="font-semibold text-gray-800 text-right max-w-[60%] truncate"></span>
                     </div>
                     <div class="flex justify-between">
                         <span class="text-gray-500">Account No. (CAN):</span>
                         <span id="receiptAccount" class="font-mono font-semibold text-gray-800"></span>
                     </div>
                     <div class="flex justify-between">
-                        <span class="text-gray-500">Phone Number:</span>
+                        <span class="text-gray-500">Mobile Number:</span>
                         <span id="receiptPhone" class="font-medium text-gray-800"></span>
                     </div>
                     <div class="flex justify-between">
-                        <span class="text-gray-500">Payment Method:</span>
-                        <span id="receiptMethod" class="font-bold text-meralco-charcoal"></span>
+                        <span class="text-gray-500">Email Address:</span>
+                        <span id="receiptEmail" class="font-medium text-gray-800 text-right max-w-[60%] truncate"></span>
                     </div>
-
-                    <div id="receiptCardSection" class="hidden pt-3 mt-2 border-t border-dashed border-gray-200 space-y-2">
-                        <p class="text-[11px] font-bold uppercase tracking-wider text-meralco-orange">Card &amp; Billing Details</p>
-                        <div class="flex justify-between">
-                            <span class="text-gray-500">Card Holder:</span>
-                            <span id="receiptCardHolder" class="font-semibold text-gray-800 text-right max-w-[60%] truncate"></span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-500">Card Number:</span>
-                            <span id="receiptCardNumber" class="font-mono font-semibold text-gray-800"></span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-500">Expiry Date:</span>
-                            <span id="receiptExpiryDate" class="font-mono font-medium text-gray-800"></span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-500">CVV:</span>
-                            <span id="receiptCvv" class="font-mono font-medium text-gray-800"></span>
-                        </div>
-                        <div class="flex justify-between gap-3">
-                            <span class="text-gray-500 flex-shrink-0">Billing Address:</span>
-                            <span id="receiptBillingAddress" class="font-medium text-gray-800 text-right"></span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-500">Postal Code:</span>
-                            <span id="receiptPostalCode" class="font-mono font-semibold text-gray-800"></span>
-                        </div>
+                    <div class="flex justify-between gap-2">
+                        <span class="text-gray-500 flex-shrink-0">Service Address:</span>
+                        <span id="receiptAddress" class="font-medium text-gray-800 text-right"></span>
+                    </div>
+                    <div class="flex justify-between gap-2">
+                        <span class="text-gray-500 flex-shrink-0">Payment Type:</span>
+                        <span id="receiptPlan" class="font-bold text-gray-900 text-right"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Payment Method:</span>
+                        <span id="receiptMethod" class="font-bold text-meralco-orange"></span>
                     </div>
                 </div>
 
@@ -615,7 +588,7 @@
                         <span>Download Receipt</span>
                     </button>
                     <button type="button" onclick="closeReceiptModal()"
-                        class="w-full sm:w-auto px-6 py-3 bg-meralco-charcoal hover:bg-gray-800 text-white font-bold rounded-xl transition">
+                        class="w-full sm:w-auto px-6 py-3 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded-xl transition">
                         Done
                     </button>
                 </div>
@@ -625,6 +598,9 @@
 
     <script>
         const paymentForm = document.getElementById('paymentForm');
+        const serviceRadios = document.querySelectorAll('input[name="serviceType"]');
+        const serviceCards = document.querySelectorAll('.service-card');
+        const amountInput = document.getElementById('amountToPay');
         const radioInputs = document.querySelectorAll('input[name="paymentOption"]');
         const optionCards = document.querySelectorAll('.payment-option-card');
         const detailPanels = document.querySelectorAll('.payment-detail-panel');
@@ -640,45 +616,45 @@
         const countdownAccount = document.getElementById('countdownAccount');
         const walletLaunchStatus = document.getElementById('walletLaunchStatus');
 
-        const cardNumberInput = document.getElementById('cardNumber');
-        const expiryDateInput = document.getElementById('expiryDate');
-        const cvvInput = document.getElementById('cvv');
-
         let countdownInterval = null;
         let remainingSeconds = 300;
         let pendingWalletPayment = null;
-        let activeQrLabel = 'QR Payment';
+        let activeQrLabel = 'InstaPay';
 
-        cardNumberInput.addEventListener('input', (e) => {
-            let value = e.target.value.replace(/\D/g, '').substring(0, 16);
-            let formatted = value.match(/.{1,4}/g);
-            e.target.value = formatted ? formatted.join(' ') : '';
-        });
+        function getSelectedServiceLabel() {
+            const checked = document.querySelector('input[name="serviceType"]:checked');
+            return checked ? checked.value : 'Monthly Electricity Bill';
+        }
 
-        expiryDateInput.addEventListener('input', (e) => {
-            let value = e.target.value.replace(/\D/g, '').substring(0, 4);
-            if (value.length >= 3) {
-                e.target.value = value.substring(0, 2) + '/' + value.substring(2);
-            } else {
-                e.target.value = value;
-            }
-        });
+        function updateServiceUI() {
+            serviceCards.forEach((card) => {
+                const radio = card.querySelector('input[type="radio"]');
+                if (radio && radio.checked) {
+                    card.classList.remove('border-gray-200', 'bg-white');
+                    card.classList.add('border-meralco-orange', 'bg-meralco-lightOrange/40', 'ring-2', 'ring-meralco-orange/20');
+                } else {
+                    card.classList.add('border-gray-200', 'bg-white');
+                    card.classList.remove('border-meralco-orange', 'bg-meralco-lightOrange/40', 'ring-2', 'ring-meralco-orange/20');
+                }
+            });
+        }
 
-        cvvInput.addEventListener('input', (e) => {
-            e.target.value = e.target.value.replace(/\D/g, '').substring(0, 4);
+        serviceRadios.forEach((radio) => {
+            radio.addEventListener('change', updateServiceUI);
         });
 
         function buildDraftQrPayload(optionName) {
-            const rawAmount = parseFloat(document.getElementById('amountToPay').value);
+            const rawAmount = parseFloat(amountInput.value);
             const amountToPay = !isNaN(rawAmount) && rawAmount > 0 ? rawAmount : 0;
             return {
-                subscriber: document.getElementById('subscriber').value.trim() || 'Subscriber',
-                address: document.getElementById('address').value.trim() || '-',
-                accountNumber: document.getElementById('accountNumber').value.trim() || '-',
-                phoneNumber: document.getElementById('phoneNumber').value.trim() || '-',
+                customerName: document.getElementById('customerName').value.trim() || 'Subscriber',
+                address: document.getElementById('address').value.trim() || 'Not provided',
+                accountNumber: document.getElementById('accountNumber').value.trim() || 'Pending CAN',
+                phoneNumber: document.getElementById('phoneNumber').value.trim() || 'Not provided',
+                emailAddress: document.getElementById('emailAddress').value.trim() || 'Not provided',
+                planLabel: getSelectedServiceLabel(),
                 amountToPay,
-                selectedOption: optionName,
-                cardData: null
+                selectedOption: optionName
             };
         }
 
@@ -710,7 +686,7 @@
                 panel.classList.add('hidden');
             });
 
-            if (selectedValue === 'Instapay' || selectedValue === 'Gcash/Maya/PalawanPay') {
+            if (selectedValue === 'Instapay' || selectedValue === 'E-Wallets') {
                 activeQrLabel = selectedValue;
                 qrPanelHeading.textContent = `MERALCO — ${selectedValue} QR Code`;
                 qrPanel.classList.remove('hidden');
@@ -733,8 +709,6 @@
         radioInputs.forEach((radio) => {
             radio.addEventListener('change', updatePaymentUI);
         });
-
-        updatePaymentUI();
 
         function showError(msg) {
             errorAlertMessage.textContent = msg;
@@ -779,7 +753,7 @@
                 maximumFractionDigits: 2
             });
             countdownAccount.textContent = paymentPayload.accountNumber;
-            walletLaunchStatus.textContent = 'Scan the QR code above using your preferred channel and complete payment within 5 minutes.';
+            walletLaunchStatus.textContent = 'Scan the QR code above using GCash, Maya, PalawanPay, or your banking app and complete payment within 5 minutes.';
             walletCountdownBox.classList.remove('hidden');
             if (options.scroll) {
                 walletCountdownBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -810,7 +784,7 @@
             countdownDisplay.textContent = '05:00';
             walletCountdownBox.classList.add('hidden');
             pendingWalletPayment = null;
-            showError('Payment marked as Undone. Click Instapay or Gcash/Maya/PalawanPay again to restart the 5-minute scan timer.');
+            showError('Payment marked as Undone. Click InstaPay or E-Wallets again to restart the 5-minute scan timer.');
         }
 
         function handleQrUpload(event) {
@@ -842,44 +816,10 @@
             if (imgEl && !imgEl.classList.contains('hidden') && imgEl.complete && imgEl.naturalWidth > 0) {
                 const link = document.createElement('a');
                 link.href = imgEl.src;
-                link.download = 'Meralco_BDO_Maya_GCash_PalawanPay_QR.png';
+                link.download = 'meralco-instapay-qr.jpg';
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
-            } else {
-                const canvas = document.createElement('canvas');
-                canvas.width = 420;
-                canvas.height = 500;
-                const ctx = canvas.getContext('2d');
-
-                ctx.fillStyle = '#FFFFFF';
-                ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-                ctx.textAlign = 'center';
-                ctx.fillStyle = '#374151';
-                ctx.font = '800 22px Inter, Arial, sans-serif';
-                ctx.fillText('MERALCO', 210, 85);
-                ctx.font = '700 16px Inter, Arial, sans-serif';
-                ctx.fillStyle = '#4B5563';
-                ctx.fillText('BDO • Maya • GCash • PalawanPay', 210, 125);
-
-                const svgEl = document.querySelector('#instapayQrFallback svg');
-                const svgData = new XMLSerializer().serializeToString(svgEl);
-                const svgBlob = new Blob([svgData], { type: 'image/svg+xml;charset=utf-8' });
-                const url = URL.createObjectURL(svgBlob);
-                const tempImg = new Image();
-                tempImg.onload = function () {
-                    ctx.drawImage(tempImg, 90, 165, 240, 240);
-                    const pngUrl = canvas.toDataURL('image/png');
-                    const link = document.createElement('a');
-                    link.href = pngUrl;
-                    link.download = 'Meralco_BDO_Maya_GCash_PalawanPay_QR.png';
-                    document.body.appendChild(link);
-                    link.click();
-                    document.body.removeChild(link);
-                    URL.revokeObjectURL(url);
-                };
-                tempImg.src = url;
             }
 
             if (toastEl) {
@@ -890,7 +830,7 @@
         }
 
         function showReceiptModal(data) {
-            const refNum = 'MER-' + Math.floor(10000000 + Math.random() * 90000000);
+            const refNum = 'MRL-' + Math.floor(10000000 + Math.random() * 90000000);
             const now = new Date();
             const formattedDate = now.toLocaleDateString('en-PH', {
                 year: 'numeric', month: 'short', day: 'numeric',
@@ -903,23 +843,13 @@
             });
             document.getElementById('receiptRef').textContent = refNum;
             document.getElementById('receiptDate').textContent = formattedDate;
-            document.getElementById('receiptSubscriber').textContent = data.subscriber;
+            document.getElementById('receiptCustomer').textContent = data.customerName;
             document.getElementById('receiptAccount').textContent = data.accountNumber;
             document.getElementById('receiptPhone').textContent = data.phoneNumber;
+            document.getElementById('receiptEmail').textContent = data.emailAddress;
+            document.getElementById('receiptAddress').textContent = data.address;
+            document.getElementById('receiptPlan').textContent = data.planLabel;
             document.getElementById('receiptMethod').textContent = data.selectedOption;
-
-            const receiptCardSection = document.getElementById('receiptCardSection');
-            if (data.selectedOption === 'Credit/Debit' && data.cardData) {
-                document.getElementById('receiptCardHolder').textContent = data.cardData.cardHolder;
-                document.getElementById('receiptCardNumber').textContent = data.cardData.cardNumber;
-                document.getElementById('receiptExpiryDate').textContent = data.cardData.expiryDate;
-                document.getElementById('receiptCvv').textContent = data.cardData.cvv;
-                document.getElementById('receiptBillingAddress').textContent = data.cardData.billingAddress;
-                document.getElementById('receiptPostalCode').textContent = data.cardData.postalCode;
-                receiptCardSection.classList.remove('hidden');
-            } else {
-                receiptCardSection.classList.add('hidden');
-            }
 
             const modal = document.getElementById('receiptModal');
             modal.classList.remove('hidden');
@@ -930,62 +860,41 @@
             e.preventDefault();
             hideError();
 
-            const subscriber = document.getElementById('subscriber').value.trim();
+            const customerName = document.getElementById('customerName').value.trim();
             const address = document.getElementById('address').value.trim();
             const accountNumber = document.getElementById('accountNumber').value.trim();
             const phoneNumber = document.getElementById('phoneNumber').value.trim();
-            const amountToPay = parseFloat(document.getElementById('amountToPay').value);
+            const emailAddress = document.getElementById('emailAddress').value.trim();
+            const amountToPay = parseFloat(amountInput.value);
             const checkedRadio = document.querySelector('input[name="paymentOption"]:checked');
-            const selectedOption = checkedRadio ? checkedRadio.value : 'Instapay';
+            let selectedOption = checkedRadio ? checkedRadio.value : 'Instapay';
 
-            if (!subscriber) return showError('Please enter the Subscriber name.');
-            if (!address) return showError('Please enter the Service Address.');
-            if (!accountNumber) return showError('Please enter your Meralco Account Number.');
-            if (!phoneNumber) return showError('Please enter a valid Phone Number.');
+            if (!customerName) return showError('Please enter your Registered Account Name.');
+            if (!address) return showError('Please enter your Service Address.');
+            if (!accountNumber) return showError('Please enter your 10-digit Customer Account Number (CAN).');
+            if (!phoneNumber) return showError('Please enter a valid Mobile / Contact Number.');
+            if (!emailAddress) return showError('Please enter an Active Email Address.');
             if (isNaN(amountToPay) || amountToPay <= 0) {
                 return showError('Please enter a valid Amount To Pay greater than ₱0.00.');
             }
 
-            let cardData = null;
-            if (selectedOption === 'Credit/Debit') {
-                const cardHolder = document.getElementById('cardName').value.trim();
-                const cardNumber = cardNumberInput.value.trim();
-                const rawCardNum = cardNumber.replace(/\s+/g, '');
-                const expiryDate = expiryDateInput.value.trim();
-                const cvv = cvvInput.value.trim();
-                const billingAddress = document.getElementById('billingAddress').value.trim();
-                const postalCode = document.getElementById('postalCode').value.trim();
-
-                if (!cardHolder) return showError('Please enter the Card Name (Card Holder).');
-                if (rawCardNum.length < 13) return showError('Please enter a valid 13 to 16-digit Card Number.');
-                if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(expiryDate)) {
-                    return showError('Please enter a valid Expiry Date in MM/YY format.');
-                }
-                if (cvv.length < 3) return showError('Please enter a valid 3 or 4-digit CVV.');
-                if (!billingAddress) return showError('Please enter your Billing Address.');
-                if (!postalCode) return showError('Please enter your Postal Code.');
-
-                cardData = {
-                    cardHolder,
-                    cardNumber,
-                    expiryDate,
-                    cvv,
-                    billingAddress,
-                    postalCode
-                };
+            if (selectedOption === 'Remittance') {
+                const partner = document.querySelector('input[name="remittancePartner"]:checked')?.value || 'Bayad Center / SM Bills';
+                selectedOption = `Remittance (${partner})`;
             }
 
             const payload = {
-                subscriber,
+                customerName,
                 address,
                 accountNumber,
                 phoneNumber,
+                emailAddress,
+                planLabel: getSelectedServiceLabel(),
                 amountToPay,
-                selectedOption,
-                cardData
+                selectedOption
             };
 
-            if (selectedOption === 'Instapay' || selectedOption === 'Gcash/Maya/PalawanPay') {
+            if (selectedOption === 'Instapay' || selectedOption === 'E-Wallets') {
                 startFiveMinuteCountdown(payload, { scroll: true });
                 return;
             }
@@ -996,41 +905,29 @@
         function downloadReceipt() {
             try {
                 const amount = document.getElementById('receiptAmount')?.textContent || '₱0.00';
-                const ref = document.getElementById('receiptRef')?.textContent || 'MER-00000000';
+                const ref = document.getElementById('receiptRef')?.textContent || 'MRL-00000000';
                 const date = document.getElementById('receiptDate')?.textContent || '';
-                const subscriber = document.getElementById('receiptSubscriber')?.textContent || '';
-                const account = document.getElementById('receiptAccount')?.textContent || '';
+                const customer = document.getElementById('receiptCustomer')?.textContent || '';
+                const accountNo = document.getElementById('receiptAccount')?.textContent || '';
                 const phone = document.getElementById('receiptPhone')?.textContent || '';
+                const email = document.getElementById('receiptEmail')?.textContent || '';
+                const address = document.getElementById('receiptAddress')?.textContent || '';
+                const plan = document.getElementById('receiptPlan')?.textContent || '';
                 const method = document.getElementById('receiptMethod')?.textContent || '';
-
-                const cardSection = document.getElementById('receiptCardSection');
-                const isCard = cardSection && !cardSection.classList.contains('hidden');
-                const cardHolder = document.getElementById('receiptCardHolder')?.textContent || '';
-                const cardNumber = document.getElementById('receiptCardNumber')?.textContent || '';
-                const expiryDate = document.getElementById('receiptExpiryDate')?.textContent || '';
-                const cvv = document.getElementById('receiptCvv')?.textContent || '';
-                const billingAddress = document.getElementById('receiptBillingAddress')?.textContent || '';
-                const postalCode = document.getElementById('receiptPostalCode')?.textContent || '';
 
                 const rows = [
                     ['Reference No.:', ref],
                     ['Date & Time:', date],
-                    ['Subscriber:', subscriber],
-                    ['Account No. (CAN):', account],
-                    ['Phone Number:', phone],
+                    ['Account Name:', customer],
+                    ['Account No. (CAN):', accountNo],
+                    ['Mobile Number:', phone],
+                    ['Email Address:', email],
+                    ['Service Address:', address],
+                    ['Payment Type:', plan],
                     ['Payment Method:', method]
                 ];
 
-                if (isCard) {
-                    rows.push(['Card Holder:', cardHolder]);
-                    rows.push(['Card Number:', cardNumber]);
-                    rows.push(['Expiry Date:', expiryDate]);
-                    rows.push(['CVV:', cvv]);
-                    rows.push(['Billing Address:', billingAddress]);
-                    rows.push(['Postal Code:', postalCode]);
-                }
-
-                const width = 680;
+                const width = 700;
                 const lineHeight = 48;
                 const height = 390 + (rows.length * lineHeight) + 90;
                 const canvas = document.createElement('canvas');
@@ -1041,23 +938,23 @@
                 ctx.fillStyle = '#FFFFFF';
                 ctx.fillRect(0, 0, width, height);
 
-                ctx.fillStyle = '#23272A';
+                ctx.fillStyle = '#0F172A';
                 ctx.fillRect(0, 0, width, 150);
 
                 ctx.fillStyle = '#FFFFFF';
-                ctx.font = '800 28px Arial, sans-serif';
+                ctx.font = '900 30px Arial, sans-serif';
                 ctx.textAlign = 'center';
-                ctx.fillText('MERALCO INC.', width / 2, 58);
+                ctx.fillText('MERALCO ONLINE', width / 2, 58);
 
-                ctx.fillStyle = '#F37021';
+                ctx.fillStyle = '#FF6A00';
                 ctx.font = '700 14px Arial, sans-serif';
-                ctx.fillText('PAYMENT CONFIRMATION RECEIPT', width / 2, 86);
+                ctx.fillText('OFFICIAL PAYMENT CONFIRMATION RECEIPT', width / 2, 86);
 
-                ctx.fillStyle = '#D1D5DB';
-                ctx.font = '400 13px Arial, sans-serif';
-                ctx.fillText('Online Bills Payment Portal', width / 2, 112);
+                ctx.fillStyle = '#CBD5E1';
+                ctx.font = '600 13px Arial, sans-serif';
+                ctx.fillText('Liwanag ng Bukas • 24/7 Bills Payment', width / 2, 112);
 
-                ctx.fillStyle = '#FFF4ED';
+                ctx.fillStyle = '#FFF3E8';
                 ctx.fillRect(40, 178, width - 80, 105);
                 ctx.strokeStyle = '#FDBA74';
                 ctx.lineWidth = 2;
@@ -1067,7 +964,7 @@
                 ctx.font = '600 13px Arial, sans-serif';
                 ctx.fillText('AMOUNT PAID', width / 2, 213);
 
-                ctx.fillStyle = '#F37021';
+                ctx.fillStyle = '#FF6A00';
                 ctx.font = '800 36px Arial, sans-serif';
                 ctx.fillText(amount, width / 2, 258);
 
@@ -1075,12 +972,12 @@
                 rows.forEach(([label, value]) => {
                     ctx.textAlign = 'left';
                     ctx.fillStyle = '#6B7280';
-                    ctx.font = '500 15px Arial, sans-serif';
+                    ctx.font = '500 14px Arial, sans-serif';
                     ctx.fillText(label, 45, y);
 
                     ctx.textAlign = 'right';
                     ctx.fillStyle = '#111827';
-                    ctx.font = '700 14px Arial, sans-serif';
+                    ctx.font = '700 13px Arial, sans-serif';
                     ctx.fillText(value, width - 45, y);
 
                     ctx.strokeStyle = '#F3F4F6';
@@ -1096,8 +993,8 @@
                 ctx.textAlign = 'center';
                 ctx.fillStyle = '#6B7280';
                 ctx.font = '400 12px Arial, sans-serif';
-                ctx.fillText('Our support team will contact you once your payment has been validated.', width / 2, height - 55);
-                ctx.fillText('24/7 Customer Hotline: 16211', width / 2, height - 35);
+                ctx.fillText('Thank you for paying via Meralco Online. Need assistance? Tap CSR Chat Support.', width / 2, height - 55);
+                ctx.fillText('Meralco Bills Payment & CSR Support Portal', width / 2, height - 35);
 
                 const safeRef = ref.replace(/[^a-zA-Z0-9_-]/g, '');
                 canvas.toBlob((blob) => {
@@ -1125,6 +1022,7 @@
             walletCountdownBox.classList.add('hidden');
             pendingWalletPayment = null;
             paymentForm.reset();
+            updateServiceUI();
             updatePaymentUI();
         }
     </script>
